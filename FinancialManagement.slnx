@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/financial-management-ui/financial-management-ui.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="src/FinancialManagement.Api/FinancialManagement.Api.csproj" />
+</Solution>

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <!-- Framework cible : .NET 9 pour les dernières optimisations de performance -->
+    <TargetFramework>net9.0</TargetFramework>
+    <!-- Activation des types nullables pour sécurité du typage -->
+    <Nullable>enable</Nullable>
+    <!-- Analyse statique implicite pour détection précoce des erreurs -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Activation de la compilation AOT-ready pour future scalabilité -->
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Dapper : Micro-ORM performant, zéro overhead vs ADO.NET brut -->
+    <PackageReference Include="Dapper" Version="2.1.35" />
+    <!-- Npgsql : Driver PostgreSQL haute performance pour .NET -->
+    <PackageReference Include="Npgsql" Version="9.0.3" />
+    <!-- FluentValidation : Validation métier expressive et testable -->
+    <PackageReference Include="FluentValidation" Version="11.11.0" />
+    <!-- FluentValidation.DependencyInjectionExtensions : Intégration DI native -->
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+    <!-- Polly : Résilience (retry, circuit breaker) pour appels IA externes -->
+    <PackageReference Include="Polly" Version="8.5.2" />
+    <!-- Polly extensions pour intégration HttpClient .NET -->
+    <PackageReference Include="Microsoft.Extensions.Http.Polly" Version="9.0.2" />
+    <!-- Microsoft Resilience : Support pour AddResiliencePipeline sur IServiceCollection -->
+    <PackageReference Include="Microsoft.Extensions.Resilience" Version="9.0.2" />
+    <!-- Azure AI Form Recognizer : Extraction intelligente de documents -->
+    <PackageReference Include="Azure.AI.FormRecognizer" Version="4.1.0" />
+    <!-- QuestPDF : Génération PDF/A-3 Factur-X performante et fluide -->
+    <PackageReference Include="QuestPDF" Version="2025.1.2" />
+  </ItemGroup>
+
+</Project>
